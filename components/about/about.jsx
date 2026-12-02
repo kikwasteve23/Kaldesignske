@@ -28,8 +28,7 @@ const AboutSection = () => {
           <p className="mt-5 text-lg leading-relaxed text-[var(--muted)]">
             Kaldesigns focuses on three things: analysis and BI visualization you
             can act on, automation that sticks, and software engineering that
-            ships. Branding and logo work are no longer part of the offer — so
-            every conversation stays on systems that improve operations.
+            ships. 
           </p>
         </div>
 
